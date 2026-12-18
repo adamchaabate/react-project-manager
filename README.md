@@ -56,9 +56,9 @@ npm run dev
 👨‍💻 Author
 Adolfo - The Dev Pirate 🏴‍☠️
 
-Landing Page
+Landing Page : https://landing-page-react-project-manager.vercel.app
 
-GitHub Profile
+GitHub Profile : https://github.com/adamchaabate
 
 Built with ❤️ and a lot of ☕
    
